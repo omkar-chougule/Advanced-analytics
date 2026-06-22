@@ -1,0 +1,15 @@
+1. Separate columns into features(X) and label(y)
+    Features = Input, y = What we want to predict.
+
+2. Split data into training  and testing (80% + 20%  or 70% + 30%, 66% + 33%).
+
+3. Specify the model (eg. Linear Regression) and apply it (fitting the model).
+
+4. Make the Predictions on the test data.
+
+5. (Optional) Visualize the test results.
+
+6. Make new prediction on unseen data (not test data).
+
+7. Model Evaluation.
+

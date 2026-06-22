@@ -1,0 +1,9 @@
+Linear Programming Problem(LPP)
+
+Optimization technique
+Used widely across all kinds of industries/ applivatins
+Prescriptive  Analytics  - What should be the action plan?
+Objective function - Mazimize / Minimize something (eg. Maximize Profit or minimize loss or Minimize wastage)
+Variables/Resources - What can we use to achieve the objective function?
+Constraints - Limitations witin which we need to work
+Python Library - PuLP
